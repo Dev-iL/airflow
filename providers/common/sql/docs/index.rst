@@ -153,7 +153,7 @@ Extra               Dependencies
 ``pyiceberg-core``  ``pyiceberg-core>=0.8.0``, ``pyiceberg-core>=0.9.1; python_version >= "3.15"``
 ``apache.iceberg``  ``apache-airflow-providers-apache-iceberg; python_version != "3.15"``
 ``amazon``          ``apache-airflow-providers-amazon>=9.38.0``
-``google``          ``apache-airflow-providers-google>=23.1.0``
+``google``          ``apache-airflow-providers-google>=23.1.0; python_version != "3.15"``
 ==================  ===================================================================================================================================================================================================================
 
 Downloading official packages
