@@ -5,7 +5,7 @@ description: Propose, extend, or implement AIR lint rules for Apache Airflow in 
 <!-- SPDX-License-Identifier: Apache-2.0
      https://www.apache.org/licenses/LICENSE-2.0 -->
 
-# Authoring Airflow lint rules in Ruff
+# Author Airflow lint rules in Ruff
 
 Start with one example that should produce a diagnostic and a similar one that should stay clean. Identify the Airflow releases and APIs relevant to those examples. Find the closest merged rule in the Airflow section of [`codes.rs`](https://github.com/astral-sh/ruff/blob/main/crates/ruff_linter/src/codes.rs) and read its implementation and mdtests in your target checkout. Ask for missing information when it changes the rule's scope or expected behavior.
 
@@ -17,7 +17,7 @@ Start with one example that should produce a diagnostic and a similar one that s
 
 ## Implement and verify
 
-- **API removal, move or signature change.** Read [Migration rules](references/migration.md) before changing qualified-name matches, compatibility guards or import fixes.
+- **API deprecation, removal, move or signature change.** Read [Migration rules](references/migration.md) before changing qualified-name matches, compatibility guards or import fixes.
 - **Dag or task behavior.** Read [Dag and task analysis](references/dag-analysis.md) before choosing the dispatch, execution context or AST traversal.
 - **Tests and real-world findings.** Read [Verification](references/verification.md) for the AIR mdtest harness, generated outputs and ecosystem checks.
 
