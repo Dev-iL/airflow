@@ -18,7 +18,7 @@ Start with one example that should produce a diagnostic and a similar one that s
 ## Implement and verify
 
 - **API deprecation, removal, move or signature change.** Read [Migration rules](references/migration.md) before changing qualified-name matches, compatibility guards or import fixes.
-- **Dag or task behavior.** Read [Dag and task analysis](references/dag-analysis.md) before choosing the dispatch, execution context or AST traversal.
+- **Dag or task behavior.** Read [Dag and task analysis](references/dag-analysis.md) for checker dispatch, execution context, inherited operator arguments and AST traversal.
 - **Tests and real-world findings.** Read [Verification](references/verification.md) for the AIR mdtest harness, generated outputs and ecosystem checks.
 
 Search the Airflow rules and `helpers.rs` for an existing predicate or fix before writing one. Follow the neighboring rule's checker and diagnostic APIs. For Airflow-specific AST checks, use the existing `seen_module(Modules::AIRFLOW)` guard before resolving names. Use **Dag** for the workflow and code formatting for `DAG` and `@dag`. Use the rule proposal guide's documentation sections and describe the consequence the user can observe.
